@@ -1,0 +1,12 @@
+id: 10105
+name: Data Catalog
+items:
+  # Metadata Management & Discovery
+  - datahub-project/datahub
+  - amundsen-io/amundsen
+  - open-metadata/OpenMetadata
+  - apache/atlas
+  
+  # Data Lineage & Governance
+  - OpenLineage/OpenLineage
+  - marquez-project/marquez

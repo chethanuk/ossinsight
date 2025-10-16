@@ -1,0 +1,15 @@
+id: 10104
+name: Data Quality
+items:
+  # Data Testing & Validation
+  - great-expectations/great_expectations
+  - dbt-labs/dbt-core
+  - sodadata/soda-core
+  - datafold/data-diff
+  
+  # Data Profiling & Analysis
+  - ydataai/ydata-profiling
+  - whylabs/whylogs
+  
+  # Data Monitoring & Observability
+  - elementary-data/elementary
